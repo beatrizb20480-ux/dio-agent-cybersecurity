@@ -193,12 +193,10 @@ Além do fluxo base desenvolvido nas aulas, implementei no SKILL.md uma regra ob
 ### 1. Código Analisado (agent/app.py)
 Trecho do código de autenticação utilizado no laboratório para validar a mitigação de SQL Injection com consultas parametrizadas:
 
-![Código app.py](docs/prints/codigo_app.py.png)
+![Código app.py](docs/prints/codigo_app_py.png)
 
 ### 2. Análise AppSec e Ficha Técnica Padronizada
 O agente validou a mitigação do SQL Injection, identificou o risco de armazenamento de senha em texto puro (*CWE-256* / *MITRE ATT&CK T1552.001*) e gerou a ficha técnica padronizada:
-
-![Análise AppSec - Parte 1](docs/prints/codigo_app_py.png)
 
 ![Análise AppSec - Parte 2](docs/prints/teste-app-py1.png)
 
